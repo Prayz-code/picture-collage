@@ -1,0 +1,29 @@
+body{
+    background-color: #dbddf1!important;
+}
+
+img{
+    max-width: 100%;
+}
+
+.container-lg img{
+    width: 100%;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+}
+
+.container-lg img:hover{
+    opacity: 0.8;
+    transform: translateY(-10px);
+    box-shadow: linear-gradient(135deg, #201259, #9483a8);
+}
+
+p{
+    font-weight: bold;
+}
+
+p:hover{
+    cursor: pointer;
+     opacity: 0.8;
+     transform: translateY(-2px);
+}
